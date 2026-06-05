@@ -1,0 +1,15 @@
+# Normalize line endings: store text files with LF in the repo, regardless of OS.
+* text=auto eol=lf
+
+# Explicit binary assets (never normalize / diff as text)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+
+# SVG is text (XML)
+*.svg text eol=lf
